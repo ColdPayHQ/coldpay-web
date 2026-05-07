@@ -18,18 +18,15 @@ export default function Footer() {
           &copy; 2026 ColdPay. Built for self-custodial Bitcoin.
         </p>
 
-        {/* Links */}
-        <div className="flex items-center gap-5">
-          {['Docs', 'API reference', 'GitHub'].map((label) => (
-            <a
-              key={label}
-              href="#"
-              className="text-sm text-[#6B7894] hover:text-[#E8ECF5] transition-colors"
-            >
-              {label}
-            </a>
-          ))}
-        </div>
+        {/* X / Twitter link */}
+        <a
+          href="https://x.com/raul_6102"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-sm text-[#6B7894] hover:text-[#E8ECF5] transition-colors"
+        >
+          @raul_6102
+        </a>
       </div>
     </footer>
   );
