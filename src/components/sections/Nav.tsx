@@ -31,6 +31,7 @@ export default function Nav() {
             ['How it works', '#how'],
             ['Integrate', '#integrate'],
             ["Don’t trust, verify", '#trust'],
+            ['FAQ', '#faq'],
           ].map(([label, href]) => (
             <a
               key={href}

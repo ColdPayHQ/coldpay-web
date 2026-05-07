@@ -252,7 +252,7 @@ export default function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
-    <section className="bg-white py-24">
+    <section id="faq" className="bg-white py-24">
       <div className="max-w-[1200px] mx-auto px-6">
         <p className="text-xs uppercase tracking-[0.2em] font-semibold text-[#F7931A] mb-4">
           FAQ
