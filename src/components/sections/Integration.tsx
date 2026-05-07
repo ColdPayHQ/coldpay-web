@@ -70,7 +70,7 @@ export default function Integration() {
               <GreenCheck>Order book matching</GreenCheck>
               <GreenCheck>Building Offer / Accept / Sign messages</GreenCheck>
               <GreenCheck>Payout curve + full CET set generation</GreenCheck>
-              <GreenCheck>Adaptor-signature &amp; DLEQ validation</GreenCheck>
+              <GreenCheck>Validation of adaptor signatures and DLEQs</GreenCheck>
               <GreenCheck>Atomic broadcast + settlement pipeline</GreenCheck>
             </ul>
           </div>
