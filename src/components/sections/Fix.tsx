@@ -1,4 +1,4 @@
-import { Users, Coins, Scale, LineChart } from 'lucide-react';
+import { Users, Coins, Scale, LineChart, Wallet } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 
 function FixCard({
@@ -38,14 +38,14 @@ export default function Fix() {
             fontSize: 'clamp(1.8rem, 3.5vw, 2.75rem)',
           }}
         >
-          Four pain points. Four answers.
+          Five pain points. Five answers.
         </h2>
 
         <div className="grid sm:grid-cols-2 gap-6">
           <FixCard
             Icon={Users}
-            problem="Counterparties can’t find each other"
-            solution="A shared API any wallet can plug into. Every wallet’s users reach every other wallet’s users."
+            problem="Counterparties can't find each other"
+            solution="A shared API any wallet can plug into. Every wallet's users reach every other wallet's users."
           />
           <FixCard
             Icon={Coins}
@@ -54,13 +54,18 @@ export default function Fix() {
           />
           <FixCard
             Icon={Scale}
-            problem="The taker can exploit the ‘free option’"
+            problem="The taker can exploit the 'free option'"
             solution="Coordinator broadcasts atomically. Both parties commit, or neither does, no exploitable window."
           />
           <FixCard
             Icon={LineChart}
             problem="Payout curves are too complex"
             solution="We build the four standard option payouts (PUT/CALL × buy/sell). Wallets just verify and sign."
+          />
+          <FixCard
+            Icon={Wallet}
+            problem="Existing DLC products need a dedicated app"
+            solution="ColdPay integrates into wallets users already have. Each new wallet grows the shared liquidity pool for everyone."
           />
         </div>
       </div>
