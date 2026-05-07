@@ -8,7 +8,7 @@ const faqs: { title: string; content: React.ReactNode }[] = [
     content: (
       <div className="space-y-4 text-[#3C4A66] leading-relaxed">
         <p>
-          ColdPay is a coordinator API for Bitcoin option contracts — PUT and CALL — built on top
+          ColdPay is a coordinator API for Bitcoin option contracts (PUT and CALL) built on top
           of Discreet Log Contracts (DLCs). It is sold as an integration to self-custodial Bitcoin
           wallet teams. By connecting to ColdPay’s REST API, a wallet can offer its users a fully
           functional, liquid market for Bitcoin options without ever taking custody of their funds.
@@ -30,8 +30,8 @@ const faqs: { title: string; content: React.ReactNode }[] = [
           <div>
             <p className="font-semibold text-[#0B1220] mb-1">Centralized exchanges</p>
             <p>
-              Offer liquidity, but at the cost of KYC, account closures, geofencing, and — most
-              critically — giving up custody. Users hand over their keys. That is a fundamental
+              Offer liquidity, but at the cost of KYC, account closures, geofencing, and (most
+              critically) giving up custody. Users hand over their keys. That is a fundamental
               trust assumption that self-custodial wallets are built to eliminate.
             </p>
           </div>
@@ -70,7 +70,7 @@ const faqs: { title: string; content: React.ReactNode }[] = [
             'Builds the DLC messages (Offer / Accept / Sign) according to spec',
             'Generates the full payout curve and the set of Contract Execution Transactions (CETs) for the chosen option type',
             'Collects adaptor signatures from both sides and validates them, including DLEQ proofs',
-            'Broadcasts the funding transaction atomically — both parties commit, or neither does, eliminating the free option exploit',
+            'Broadcasts the funding transaction atomically: both parties commit, or neither does, eliminating the free option exploit',
             'Watches the oracle at expiry and broadcasts the winning CET',
           ].map((step, i) => (
             <li key={i} className="flex items-start gap-3">
@@ -113,8 +113,8 @@ const faqs: { title: string; content: React.ReactNode }[] = [
           ))}
         </ul>
         <p>
-          Everything else — matching, payout curve generation, CET construction, signature
-          validation, broadcast, settlement — is handled by ColdPay.
+          Everything else (matching, payout curve generation, CET construction, signature
+          validation, broadcast, settlement) is handled by ColdPay.
         </p>
       </div>
     ),
@@ -126,11 +126,11 @@ const faqs: { title: string; content: React.ReactNode }[] = [
         {[
           {
             heading: 'A new revenue stream',
-            body: 'Options trading generates per-trade fee revenue. As an integrated wallet, you earn a share of every trade your users place. This is a meaningful, recurring revenue stream beyond the thin margins on simple sends — and it requires no new custody risk on your part.',
+            body: 'Options trading generates per-trade fee revenue. As an integrated wallet, you earn a share of every trade your users place. This is a meaningful, recurring revenue stream beyond the thin margins on simple sends, and it requires no new custody risk on your part.',
           },
           {
             heading: 'Immediate access to a shared liquidity pool',
-            body: 'This is the key network effect. When you integrate, your users don’t just trade against each other — they trade against the users of every other wallet that has integrated ColdPay. From day one, your users have access to a unified order book with concentrated depth. You don’t need to build liquidity from scratch. You plug in and inherit it.',
+            body: 'This is the key network effect. When you integrate, your users don’t just trade against each other: they trade against the users of every other wallet that has integrated ColdPay. From day one, your users have access to a unified order book with concentrated depth. You don’t need to build liquidity from scratch. You plug in and inherit it.',
           },
           {
             heading: 'A differentiated feature, fast',
@@ -177,7 +177,7 @@ const faqs: { title: string; content: React.ReactNode }[] = [
               'Take custody of user funds',
               'Sign on behalf of users (no private keys, ever)',
               'Modify contract terms after both parties have signed',
-              'Block settlement — users can broadcast their own CETs at any time',
+              'Block settlement (users can broadcast their own CETs at any time)',
             ].map((item) => (
               <li key={item} className="flex items-start gap-3">
                 <span className="text-red-500 font-bold flex-shrink-0">✕</span>
@@ -201,11 +201,11 @@ const faqs: { title: string; content: React.ReactNode }[] = [
         {[
           {
             heading: 'Custodial pressure is increasing',
-            body: 'Regulatory action against centralized derivatives exchanges is accelerating — account closures, KYC requirements, and geofencing are becoming more aggressive every quarter. Users are looking for alternatives.',
+            body: 'Regulatory action against centralized derivatives exchanges is accelerating: account closures, KYC requirements, and geofencing are becoming more aggressive every quarter. Users are looking for alternatives.',
           },
           {
             heading: 'Self-custodial wallets need sustainable revenue',
-            body: 'Transaction fee revenue is under pressure. Wallets that offer premium financial services — options, derivatives, yield — will have a structural advantage over those that don’t.',
+            body: 'Transaction fee revenue is under pressure. Wallets that offer premium financial services (options, derivatives, yield) will have a structural advantage over those that don’t.',
           },
           {
             heading: 'The DLC protocol is ready',
@@ -240,7 +240,7 @@ const faqs: { title: string; content: React.ReactNode }[] = [
         </ul>
         <p>
           The coordinator is built and validated end-to-end on Bitcoin regtest. Production oracle
-          integrations and the first mainnet pilots are the immediate next step — and we want to
+          integrations and the first mainnet pilots are the immediate next step, and we want to
           do those with you.
         </p>
       </div>
