@@ -129,16 +129,12 @@ const faqs: { title: string; content: React.ReactNode }[] = [
             body: 'Options trading generates per-trade fee revenue. As an integrated wallet, you earn a share of every trade your users place. This is a meaningful, recurring revenue stream beyond the thin margins on simple sends, and it requires no new custody risk on your part.',
           },
           {
-            heading: 'Immediate access to a shared liquidity pool',
-            body: 'This is the key network effect. When you integrate, your users don’t just trade against each other: they trade against the users of every other wallet that has integrated ColdPay. From day one, your users have access to a unified order book with concentrated depth. You don’t need to build liquidity from scratch. You plug in and inherit it.',
+            heading: 'No custody risk added',
+            body: 'Your users keep their keys. You never touch their funds. There is no new regulatory surface for you to manage, no insurance requirement, no cold storage infrastructure to operate.',
           },
           {
             heading: 'A differentiated feature, fast',
             body: 'Self-custodial Bitcoin options is a genuinely new capability for a wallet to offer. It is a strong product differentiator in a market where most wallets look alike. And because ColdPay handles the DLC complexity, your team can ship it without becoming DLC experts.',
-          },
-          {
-            heading: 'No custody risk added',
-            body: 'Your users keep their keys. You never touch their funds. There is no new regulatory surface for you to manage, no insurance requirement, no cold storage infrastructure to operate.',
           },
         ].map(({ heading, body }) => (
           <div key={heading}>
@@ -146,6 +142,16 @@ const faqs: { title: string; content: React.ReactNode }[] = [
             <p>{body}</p>
           </div>
         ))}
+        <div>
+          <p className="font-semibold text-[#0B1220] mb-1">Immediate access to a shared liquidity pool</p>
+          <p>
+            This is the key network effect. When you integrate, your users don’t just trade
+            against each other: they trade against the{' '}
+            <span className="font-bold text-[#0B1220]">users of every other wallet that has integrated ColdPay</span>.
+            From day one, your users have access to a unified order book with concentrated depth.
+            You don’t need to build liquidity from scratch. You plug in and inherit it.
+          </p>
+        </div>
       </div>
     ),
   },
