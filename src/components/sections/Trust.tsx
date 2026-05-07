@@ -14,16 +14,16 @@ export default function Trust() {
             fontSize: 'clamp(1.8rem, 3.5vw, 2.75rem)',
           }}
         >
-          What the coordinator can (and cannot) do.
+          What the coordinator does (and does not) do.
         </h2>
         <p className="italic text-[#6B7894] text-lg mb-14">
           This is the section your security team will read first. Read it.
         </p>
 
         <div className="grid md:grid-cols-2 gap-6">
-          {/* CAN */}
+          {/* DOES */}
           <div className="border border-[#2A3554] rounded-md p-8 bg-[#1A2540]">
-            <h3 className="text-[#F7931A] font-bold text-lg mb-6">CAN</h3>
+            <h3 className="text-[#F7931A] font-bold text-lg mb-6">DOES</h3>
             <ul className="space-y-4">
               {[
                 'Build DLC-spec compliant messages',
@@ -39,9 +39,9 @@ export default function Trust() {
             </ul>
           </div>
 
-          {/* CANNOT */}
+          {/* DOES NOT */}
           <div className="border border-[#2A3554] rounded-md p-8 bg-[#1A2540]">
-            <h3 className="text-[#F7931A] font-bold text-lg mb-6">CANNOT</h3>
+            <h3 className="text-[#F7931A] font-bold text-lg mb-6">DOES NOT</h3>
             <ul className="space-y-4">
               {[
                 'Take custody of user funds',
