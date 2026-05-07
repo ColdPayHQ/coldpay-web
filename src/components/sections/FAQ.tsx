@@ -62,8 +62,9 @@ const faqs: { title: string; content: React.ReactNode }[] = [
           protocol machinery, without ever holding keys or funds.
         </p>
         <p>
-          When a user wants to buy a CALL option, they post an offer via the wallet’s UI. ColdPay
-          matches that offer against a taker from any integrated wallet. The coordinator then:
+          For example, when a user wants to buy a CALL option, they post an offer
+          via your wallet’s UI. ColdPay matches that offer against a taker from any integrated
+          wallet. The coordinator then:
         </p>
         <ol className="space-y-2 list-none">
           {[
@@ -86,7 +87,7 @@ const faqs: { title: string; content: React.ReactNode }[] = [
         </ol>
         <p>
           At every step, private keys never leave the users’ wallets. The coordinator works
-          exclusively with public keys, unsigned transactions, and adaptor signatures. Settlement is
+          exclusively with public keys, transactions, and signatures. Settlement is
           non-custodial by construction: even if ColdPay goes silent, either party can broadcast
           their pre-signed refund transaction and recover their collateral.
         </p>
