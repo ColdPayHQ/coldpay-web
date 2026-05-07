@@ -18,7 +18,6 @@ function FixCard({
           <Icon className="w-5 h-5 text-[#F7931A]" />
         </div>
         <p className="font-bold text-[#0B1220] mb-2">{problem}</p>
-        <p className="text-[#F7931A] font-bold mb-2">&rarr;</p>
         <p className="text-[#3C4A66]">{solution}</p>
       </div>
     </div>
