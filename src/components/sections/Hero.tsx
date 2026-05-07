@@ -29,8 +29,8 @@ export default function Hero() {
               Self-custodial Bitcoin options, in your wallet.
             </h1>
             <p className="text-lg text-[#B7C0D4] leading-relaxed max-w-2xl mb-10">
-              ColdPay is a DLC coordinator API that lets any Bitcoin wallet offer a liquid market
-              for PUT and CALL options, without taking custody of user funds.
+              ColdPay is an API service that lets any Bitcoin wallet offer a liquid market for PUT
+              and CALL options, without taking custody of user funds (since it’s based in DLCs)
             </p>
             <div className="flex flex-wrap gap-4">
               <a
