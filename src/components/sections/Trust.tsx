@@ -26,9 +26,9 @@ export default function Trust() {
             <h3 className="text-[#F7931A] font-bold text-lg mb-6">CAN</h3>
             <ul className="space-y-4">
               {[
-                'Refuse to match orders or stop serving',
+                'Build DLC-spec compliant messages',
                 'Propose payout curves (which the wallet must verify)',
-                'Build messages, validate signatures, broadcast txs',
+                'Validate parties signatures, broadcast txs',
                 'Watch the oracle and broadcast winning CETs',
               ].map((item) => (
               <li key={item} className="flex items-start gap-3 text-[#B7C0D4]">
