@@ -34,16 +34,16 @@ export default function Hero() {
             </p>
             <div className="flex flex-wrap gap-4">
               <a
-                href="#contact"
+                href="#how"
                 className="bg-[#F7931A] text-[#0B1220] font-semibold px-6 py-3 rounded-md hover:bg-[#e8841a] transition-colors"
               >
-                Talk to us
+                How it works
               </a>
               <a
-                href="#how"
+                href="#integrate"
                 className="border border-[#2A3554] text-[#E8ECF5] font-semibold px-6 py-3 rounded-md hover:border-[#F7931A] transition-colors"
               >
-                How it works
+                Integrate
               </a>
             </div>
           </div>

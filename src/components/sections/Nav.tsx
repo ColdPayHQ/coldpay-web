@@ -31,7 +31,6 @@ export default function Nav() {
             ['How it works', '#how'],
             ['Integrate', '#integrate'],
             ['Trust', '#trust'],
-            ['Contact', '#contact'],
           ].map(([label, href]) => (
             <a
               key={href}
@@ -41,20 +40,7 @@ export default function Nav() {
               {label}
             </a>
           ))}
-          <a
-            href="#contact"
-            className="text-sm font-semibold bg-[#F7931A] text-[#0B1220] px-4 py-2 rounded-md hover:bg-[#e8841a] transition-colors"
-          >
-            Talk to us
-          </a>
         </div>
-        {/* Mobile CTA */}
-        <a
-          href="#contact"
-          className="md:hidden text-sm font-semibold bg-[#F7931A] text-[#0B1220] px-4 py-2 rounded-md"
-        >
-          Talk to us
-        </a>
       </div>
     </nav>
   );
