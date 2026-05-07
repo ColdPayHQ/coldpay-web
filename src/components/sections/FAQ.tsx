@@ -239,9 +239,9 @@ const faqs: { title: string; content: React.ReactNode }[] = [
           ))}
         </ul>
         <p>
-          The coordinator is built and validated end-to-end on Bitcoin regtest. Production oracle
-          integrations and the first mainnet pilots are the immediate next step, and we want to
-          do those with you.
+          The coordinator is built and validated end-to-end on Bitcoin regtest and testnet3.
+          Production integrations and the first mainnet pilots are the immediate next step,
+          and we want to do those with you.
         </p>
       </div>
     ),
