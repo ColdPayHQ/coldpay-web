@@ -1,4 +1,4 @@
-import { Users, Coins, Scale, LineChart, Wallet } from 'lucide-react';
+import { Users, Coins, Scale, LineChart } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 
 function FixCard({
@@ -38,7 +38,7 @@ export default function Fix() {
             fontSize: 'clamp(1.8rem, 3.5vw, 2.75rem)',
           }}
         >
-          Five pain points. Five answers.
+          Four pain points. Four answers.
         </h2>
 
         <div className="grid sm:grid-cols-2 gap-6">
@@ -61,11 +61,6 @@ export default function Fix() {
             Icon={LineChart}
             problem="Payout curves are too complex"
             solution="We build the four standard option payouts (PUT/CALL × buy/sell). Wallets just verify and sign."
-          />
-          <FixCard
-            Icon={Wallet}
-            problem="Existing DLC products need a dedicated app"
-            solution="ColdPay integrates into wallets users already have. Each new wallet grows the shared liquidity pool for everyone."
           />
         </div>
       </div>
