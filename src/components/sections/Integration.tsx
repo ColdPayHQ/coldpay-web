@@ -26,8 +26,8 @@ export default function Integration() {
           Plug in. Don’t reinvent.
         </h2>
         <p className="text-[#3C4A66] text-lg max-w-2xl mb-14">
-          REST API. Hex-encoded protocol payloads. Minimal new cryptography to write, the wallet
-          signs things it already knows how to sign.
+          Offer Bitcoin option contracts in your wallet by Integrating with our REST API. Minimal
+          new cryptography to write, the wallet signs things it already knows how to sign.
         </p>
 
         <div className="grid md:grid-cols-2 gap-6">
