@@ -10,13 +10,13 @@ const faqs: { title: string; content: React.ReactNode }[] = [
         <p>
           ColdPay is a coordinator API for Bitcoin option contracts (PUT and CALL) built on top
           of Discreet Log Contracts (DLCs). It is sold as an integration to self-custodial Bitcoin
-          wallet teams. By connecting to ColdPay’s REST API, a wallet can offer its users a fully
+          wallet teams. By connecting to ColdPay's REST API, a wallet can offer its users a fully
           functional, liquid market for Bitcoin options without ever taking custody of their funds.
         </p>
         <p>
           Think of it as infrastructure: the same way a payment processor handles the complexity of
-          card rails so a merchant doesn’t have to, ColdPay handles the complexity of DLC protocol
-          machinery so your wallet team doesn’t have to.
+          card rails so a merchant doesn't have to, ColdPay handles the complexity of DLC protocol
+          machinery so your wallet team doesn't have to.
         </p>
       </div>
     ),
@@ -39,9 +39,20 @@ const faqs: { title: string; content: React.ReactNode }[] = [
             <p className="font-semibold text-[#0B1220] mb-1">Peer-to-peer DLCs</p>
             <p>
               Preserve custody, but are impractical at scale. Two parties have to find each other.
-              Liquidity is thin and siloed. The offerer is exposed to the “free option” problem
+              Liquidity is thin and siloed. The offerer is exposed to the "free option" problem
               (the taker can observe price movement and decide whether to accept, with no cost). And
               both sides have to implement complex payout curve logic themselves.
+            </p>
+          </div>
+          <div>
+            <p className="font-semibold text-[#0B1220] mb-1">DLC-specific wallet apps</p>
+            <p>
+              A handful of DLC-based options products do exist. But they require users to install a
+              dedicated wallet app and register a new account. This turns each product into a walled
+              garden: liquidity is limited to that app's own user base, adoption requires a behaviour
+              change from the user, and each new entrant starts from zero. ColdPay takes the opposite
+              approach: bring the capability to wallets users already have, so that liquidity
+              aggregates across the whole ecosystem instead of fragmenting inside each app.
             </p>
           </div>
         </div>
@@ -63,7 +74,7 @@ const faqs: { title: string; content: React.ReactNode }[] = [
         </p>
         <p>
           For example, when a user wants to buy a CALL option, they post an offer
-          via your wallet’s UI. ColdPay matches that offer against a taker from any integrated
+          via your wallet's UI. ColdPay matches that offer against a taker from any integrated
           wallet. The coordinator then:
         </p>
         <ol className="space-y-2 list-none">
@@ -86,7 +97,7 @@ const faqs: { title: string; content: React.ReactNode }[] = [
           ))}
         </ol>
         <p>
-          At every step, private keys never leave the users’ wallets. The coordinator works
+          At every step, private keys never leave the users' wallets. The coordinator works
           exclusively with public keys, transactions, and signatures. Settlement is
           non-custodial by construction: even if ColdPay goes silent, either party can broadcast
           their pre-signed refund transaction and recover their collateral.
@@ -146,11 +157,11 @@ const faqs: { title: string; content: React.ReactNode }[] = [
         <div>
           <p className="font-semibold text-[#0B1220] mb-1">Immediate access to a shared liquidity pool</p>
           <p>
-            This is the key network effect. When you integrate, your users don’t just trade
+            This is the key network effect. When you integrate, your users don't just trade
             against each other: they trade against the{' '}
             <span className="font-bold text-[#0B1220]">users of every other wallet that has integrated ColdPay</span>.
             From day one, your users have access to a unified order book with concentrated depth.
-            You don’t need to build liquidity from scratch. You plug in and inherit it.
+            You don't need to build liquidity from scratch. You plug in and inherit it.
           </p>
         </div>
       </div>
@@ -212,7 +223,7 @@ const faqs: { title: string; content: React.ReactNode }[] = [
           },
           {
             heading: 'Self-custodial wallets need sustainable revenue',
-            body: 'Transaction fee revenue is under pressure. Wallets that offer premium financial services (options, derivatives, yield) will have a structural advantage over those that don’t.',
+            body: 'Transaction fee revenue is under pressure. Wallets that offer premium financial services (options, derivatives, yield) will have a structural advantage over those that don\'t.',
           },
           {
             heading: 'The DLC protocol is ready',
