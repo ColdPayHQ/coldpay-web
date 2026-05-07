@@ -30,7 +30,7 @@ export default function Problem() {
           and lose privacy, control, and (sometimes) their account.
         </p>
 
-        <div className="grid md:grid-cols-2 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {/* Card 1 */}
           <div className="border border-[#E2E6EE] rounded-md overflow-hidden">
             <div className="flex">
@@ -70,8 +70,30 @@ export default function Problem() {
                 <ul className="space-y-3">
                   <BulletX>Counterparties have to find each other</BulletX>
                   <BulletX>Liquidity is fragmented across silos</BulletX>
-                  <BulletX>Acceptor’s “free option” exploits the offerer</BulletX>
+                  <BulletX>Acceptor's "free option" exploits the offerer</BulletX>
                   <BulletX>Each side must build complex payout curves</BulletX>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          {/* Card 3 */}
+          <div className="border border-[#E2E6EE] rounded-md overflow-hidden">
+            <div className="flex">
+              <div className="w-1 bg-[#DC2626] flex-shrink-0" />
+              <div className="p-8">
+                <h3
+                  className="font-bold text-[#0B1220] text-xl mb-1"
+                  style={{ fontFamily: "Georgia, 'Iowan Old Style', 'Source Serif 4', serif" }}
+                >
+                  DLC-specific wallet apps
+                </h3>
+                <p className="italic text-[#6B7894] text-sm mb-6">Self-custodial, but siloed.</p>
+                <ul className="space-y-3">
+                  <BulletX>Requires installing a dedicated wallet app</BulletX>
+                  <BulletX>Liquidity limited to each app's own users</BulletX>
+                  <BulletX>Adoption requires users to switch wallets</BulletX>
+                  <BulletX>Every new entrant starts from zero</BulletX>
                 </ul>
               </div>
             </div>
