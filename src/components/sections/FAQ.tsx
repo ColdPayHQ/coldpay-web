@@ -57,7 +57,7 @@ const faqs: { title: string; content: React.ReactNode }[] = [
           </div>
         </div>
         <p>
-          ColdPay eliminates both trade-offs. It brings exchange-grade liquidity to a
+          ColdPay eliminates these trade-offs. It brings exchange-grade liquidity to a
           self-custodial, DLC-based options market.
         </p>
       </div>
