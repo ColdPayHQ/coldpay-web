@@ -45,11 +45,11 @@ export default function Integration() {
               </h3>
             </div>
             <ul className="space-y-3 text-[#B7C0D4]">
-              <GreenCheck>Bearer-token auth on coordinator API</GreenCheck>
+              <GreenCheck>Order book / order status UI</GreenCheck>
               <GreenCheck>Funding pubkey &amp; UTXO selection</GreenCheck>
               <GreenCheck>Local signing of CET adaptor sigs</GreenCheck>
               <GreenCheck>Local signing of refund + funding inputs</GreenCheck>
-              <GreenCheck>Order book / order status UI</GreenCheck>
+              <GreenCheck>Bearer-token auth on coordinator API</GreenCheck>
             </ul>
           </div>
 
