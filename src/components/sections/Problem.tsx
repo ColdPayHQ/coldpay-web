@@ -70,7 +70,7 @@ export default function Problem() {
                 <ul className="space-y-3">
                   <BulletX>Counterparties have to find each other</BulletX>
                   <BulletX>Liquidity is fragmented across silos</BulletX>
-                  <BulletX>Acceptor's "free option" exploits the offerer</BulletX>
+                  <BulletX>Acceptor&apos;s &quot;free option&quot; exploits the offerer</BulletX>
                   <BulletX>Each side must build complex payout curves</BulletX>
                 </ul>
               </div>
@@ -91,7 +91,7 @@ export default function Problem() {
                 <p className="italic text-[#6B7894] text-sm mb-6">Self-custodial, but siloed.</p>
                 <ul className="space-y-3">
                   <BulletX>Requires installing a dedicated wallet app</BulletX>
-                  <BulletX>Liquidity limited to each app's own users</BulletX>
+                  <BulletX>Liquidity limited to each app&apos;s own users</BulletX>
                   <BulletX>Adoption requires users to switch wallets</BulletX>
                   <BulletX>Every new entrant starts from zero</BulletX>
                 </ul>
