@@ -142,7 +142,7 @@ const faqs: { title: string; content: React.ReactNode }[] = [
           },
           {
             heading: 'No custody risk added',
-            body: 'Your users keep their keys. You never touch their funds. There is no new regulatory surface for you to manage, no insurance requirement, no cold storage infrastructure to operate.',
+            body: 'Your users keep their keys. You never touch their funds.',
           },
           {
             heading: 'A differentiated feature, fast',
