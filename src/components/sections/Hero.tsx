@@ -12,7 +12,7 @@ export default function Hero() {
       <div className="relative max-w-[1200px] mx-auto px-6 pt-24 pb-20 w-full">
         {/* Eyebrow */}
         <p className="text-xs uppercase tracking-[0.2em] font-semibold text-[#F7931A] mb-6">
-          BTC Prague 2026 · Now in Beta
+          Power your Bitcoin wallet with DLCs
         </p>
 
         {/* Headline block with left orange bar */}
