@@ -90,9 +90,9 @@ export default function Problem() {
                 </h3>
                 <p className="italic text-[#6B7894] text-sm mb-6">Self-custodial, but siloed.</p>
                 <ul className="space-y-3">
-                  <BulletX>Requires installing a dedicated wallet app</BulletX>
-                  <BulletX>Liquidity limited to each app&apos;s own users</BulletX>
-                  <BulletX>Adoption requires users to switch wallets</BulletX>
+                  <BulletX>Requires a dedicated wallet app</BulletX>
+                  <BulletX>Liquidity limited to each app&apos;s users</BulletX>
+                  <BulletX>Adoption requires to switch wallets</BulletX>
                   <BulletX>Every new entrant starts from zero</BulletX>
                 </ul>
               </div>
