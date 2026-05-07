@@ -54,7 +54,7 @@ export default function Fix() {
           />
           <FixCard
             Icon={Scale}
-            problem="Free option exploits the offerer"
+            problem="The taker can exploit the ‘free option’"
             solution="Coordinator broadcasts atomically. Both parties commit, or neither does, no exploitable window."
           />
           <FixCard
