@@ -70,7 +70,7 @@ export default function Problem() {
                 <ul className="space-y-3">
                   <BulletX>Users have to find each other</BulletX>
                   <BulletX>Liquidity is fragmented across silos</BulletX>
-                  <BulletX>Taker&apos;s &quot;free option&quot; exploits the maker</BulletX>
+                  <BulletX>Taker&apos;s &quot;free option&quot; exploits maker</BulletX>
                   <BulletX>Each side to build payout curves</BulletX>
                 </ul>
               </div>
