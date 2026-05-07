@@ -68,10 +68,10 @@ export default function Problem() {
                   Self-custodial, but unusable at scale.
                 </p>
                 <ul className="space-y-3">
-                  <BulletX>Counterparties have to find each other</BulletX>
+                  <BulletX>Users have to find each other</BulletX>
                   <BulletX>Liquidity is fragmented across silos</BulletX>
-                  <BulletX>Acceptor&apos;s &quot;free option&quot; exploits the offerer</BulletX>
-                  <BulletX>Each side must build complex payout curves</BulletX>
+                  <BulletX>Taker&apos;s &quot;free option&quot; exploits the maker</BulletX>
+                  <BulletX>Each side to build payout curves</BulletX>
                 </ul>
               </div>
             </div>
