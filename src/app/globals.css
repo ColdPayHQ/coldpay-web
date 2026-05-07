@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #0B1220;
+  --navy-alt: #1A2540;
+  --orange: #F7931A;
+  --text-dark: #E8ECF5;
+  --text-dark-muted: #B7C0D4;
+  --text-light: #0B1220;
+  --text-light-muted: #3C4A66;
+  --muted: #6B7894;
+  --border-dark: #2A3554;
+  --border-light: #E2E6EE;
+  --off-white: #F4F6FB;
+  --red: #DC2626;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--navy);
+  color: var(--text-dark);
+  font-family: system-ui, -apple-system, 'Segoe UI', Inter, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif {
+  font-family: Georgia, 'Iowan Old Style', 'Source Serif 4', serif;
+}
