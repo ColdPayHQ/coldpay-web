@@ -23,7 +23,7 @@ export default function Integration() {
             fontSize: 'clamp(1.8rem, 3.5vw, 2.75rem)',
           }}
         >
-          Plug in. Don’t reinvent.
+          Plug in. Don't reinvent.
         </h2>
         <p className="text-[#3C4A66] text-lg max-w-2xl mb-14">
           Offer Bitcoin option contracts in your wallet by Integrating with our REST API. Minimal
@@ -53,7 +53,7 @@ export default function Integration() {
             </ul>
           </div>
 
-          {/* Coordinator handles — light card */}
+          {/* ColdPay handles — light card */}
           <div className="bg-[#F4F6FB] border border-[#E2E6EE] rounded-md p-8">
             <div className="flex items-center gap-3 mb-6">
               <div className="w-8 h-8 rounded-full bg-[#F7931A]/10 flex items-center justify-center">
@@ -63,7 +63,7 @@ export default function Integration() {
                 className="font-bold text-[#0B1220] text-lg"
                 style={{ fontFamily: "Georgia, 'Iowan Old Style', 'Source Serif 4', serif" }}
               >
-                Coordinator handles
+                ColdPay handles
               </h3>
             </div>
             <ul className="space-y-3 text-[#3C4A66]">

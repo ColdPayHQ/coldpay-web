@@ -14,7 +14,7 @@ export default function Trust() {
             fontSize: 'clamp(1.8rem, 3.5vw, 2.75rem)',
           }}
         >
-          What the coordinator does (and does not) do.
+          What ColdPay does (and does not) do.
         </h2>
         <p className="italic text-[#6B7894] text-lg mb-14">
           This is the section your security team will read first. Read it.
