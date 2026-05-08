@@ -45,22 +45,22 @@ export default function Fix() {
           <FixCard
             Icon={Users}
             problem="Counterparties can't find each other"
-            solution="A shared API any wallet can plug into. Every wallet's users reach every other wallet's users."
+            solution="ColdPay provides a shared API any wallet can plug into. Every wallet's users reach every other wallet's users."
           />
           <FixCard
             Icon={Coins}
             problem="Liquidity is fragmented across silos"
-            solution="One unified order book. Concentrated depth across all integrated wallets."
+            solution="ColdPay maintains one unified order book with concentrated depth across all integrated wallets."
           />
           <FixCard
             Icon={Scale}
             problem="The taker can exploit the 'free option'"
-            solution="Coordinator broadcasts atomically. Both parties commit, or neither does, no exploitable window."
+            solution="ColdPay broadcasts the funding transaction atomically. Both parties commit, or neither does, no exploitable window."
           />
           <FixCard
             Icon={LineChart}
             problem="Payout curves are too complex"
-            solution="We build the four standard option payouts (PUT/CALL × buy/sell). Wallets just verify and sign."
+            solution="ColdPay builds the four standard option payouts (PUT/CALL × buy/sell). Wallets just verify and sign."
           />
         </div>
       </div>
