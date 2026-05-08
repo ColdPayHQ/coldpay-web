@@ -2,7 +2,7 @@ const steps = [
   {
     n: 1,
     title: 'Order',
-    body: 'Maker posts an offer (instrument, side, price, qty) via the wallet. Funds reserved locally.',
+    body: 'Maker posts an offer via the wallet. Full collateral reserved locally: no margin, no liquidation risk.',
   },
   {
     n: 2,

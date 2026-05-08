@@ -47,7 +47,7 @@ export default function Trust() {
                 'Take custody of user funds',
                 'Sign on behalf of users (no private keys, ever)',
                 'Modify contract terms after the parties have signed',
-                'Block settlement, users can broadcast CETs themselves',
+                'Operate on margin: both parties post full collateral upfront, no liquidation risk',
               ].map((item) => (
               <li key={item} className="flex items-start gap-3 text-[#B7C0D4]">
                 <X className="w-4 h-4 text-red-500 flex-shrink-0 mt-0.5" />
