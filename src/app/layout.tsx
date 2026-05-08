@@ -4,7 +4,7 @@ import './globals.css';
 export const metadata: Metadata = {
   title: 'ColdPay: Self-custodial Bitcoin options, in your wallet.',
   description:
-    'ColdPay: a DLC coordinator API that lets Bitcoin wallets offer self-custodial PUT and CALL options.',
+    'Self-custodial PUT & CALL Bitcoin options, powered by DLCs. Plug into any wallet. No custody. No liquidations.',
 };
 
 export default function RootLayout({
