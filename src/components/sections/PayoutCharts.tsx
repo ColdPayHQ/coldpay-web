@@ -94,7 +94,7 @@ export default function PayoutCharts() {
           Four payouts. Every option contract.
         </h2>
         <p className="text-[#3C4A66] text-lg max-w-2xl mb-12">
-          PUT and CALL × buy and sell. The coordinator builds the payout curve, generates the CETs,
+          PUT and CALL × buy and sell. ColdPay builds the payout curve, generates the CETs,
           and serves the contract terms to both sides.
         </p>
 
@@ -114,7 +114,7 @@ export default function PayoutCharts() {
         </div>
 
         <p className="mt-8 text-sm text-[#6B7894] italic">
-          Strike = 100, premium = 10 (illustrative). Coordinator generates the full CET set from
+          Strike = 100, premium = 10 (illustrative). ColdPay generates the full CET set from
           these high-level parameters.
         </p>
       </div>
