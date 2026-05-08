@@ -7,22 +7,22 @@ const steps = [
   {
     n: 2,
     title: 'Match',
-    body: 'Coordinator matches with a taker from any integrated wallet on the same order book.',
+    body: 'ColdPay matches with a taker from any integrated wallet on the same order book.',
   },
   {
     n: 3,
     title: 'Sign',
-    body: 'Coordinator builds the contract. Each side reviews and signs locally, keys never leave.',
+    body: 'ColdPay builds the contract. Each side reviews and signs locally, keys never leave.',
   },
   {
     n: 4,
     title: 'Broadcast',
-    body: 'Coordinator validates both signature sets, then broadcasts the funding transaction atomically.',
+    body: 'ColdPay validates both signature sets, then broadcasts the funding transaction atomically.',
   },
   {
     n: 5,
     title: 'Settle',
-    body: 'Oracle attests at expiry. Winning party broadcasts the CET. Coordinator can do this for them.',
+    body: 'Oracle attests at expiry. Winning party broadcasts the CET. ColdPay can do this for them.',
   },
 ];
 
@@ -71,7 +71,7 @@ export default function Steps() {
         </div>
 
         <p className="mt-10 italic text-[#6B7894] text-sm">
-          At every step the coordinator works with public keys, unsigned transactions, and adaptor
+          At every step ColdPay works with public keys, unsigned transactions, and adaptor
           signatures only.
         </p>
       </div>
