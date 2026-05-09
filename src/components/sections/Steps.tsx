@@ -70,10 +70,6 @@ export default function Steps() {
           ))}
         </div>
 
-        <p className="mt-10 italic text-[#6B7894] text-sm">
-          At every step ColdPay works with public keys, unsigned transactions, and adaptor
-          signatures only.
-        </p>
       </div>
     </section>
   );
