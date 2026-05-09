@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     siteName: 'ColdPay',
     images: [
       {
-        url: '/og-image.png',
+        url: '/public/og-image.png',
         width: 1200,
         height: 630,
         alt: 'ColdPay',
