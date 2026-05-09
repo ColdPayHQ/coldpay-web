@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'ColdPay: Self-custodial Bitcoin options, in your wallet.',
     description:
-      'Self-custodial PUT & CALL Bitcoin options, powered by DLCs. Plug into any wallet. No custody. No liquidations.',
+      'Self-custodial PUT and CALL options in Bitcoin, powered by DLCs. Plug into any wallet. No custody. No liquidations.',
     url: 'https://coldpay.me',
     siteName: 'ColdPay',
     images: [
