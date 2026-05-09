@@ -17,8 +17,12 @@ function FixCard({
         <div className="w-10 h-10 rounded-full bg-[#F7931A]/10 flex items-center justify-center mb-5">
           <Icon className="w-5 h-5 text-[#F7931A]" />
         </div>
-        <p className="font-bold text-[#0B1220] mb-2">{problem}</p>
-        <p className="text-[#3C4A66]">{solution}</p>
+        <p className="font-bold text-[#0B1220] mb-2">
+          <span className="text-gray-300 mr-1">😢</span>{problem}
+        </p>
+        <p className="text-[#3C4A66]">
+          <span className="mr-1">😊</span>{solution}
+        </p>
       </div>
     </div>
   );
