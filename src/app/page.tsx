@@ -11,7 +11,7 @@ import Trust from '@/components/sections/Trust';
 import WhyNow from '@/components/sections/WhyNow';
 import WinWin from '@/components/sections/WinWin';
 import Status from '@/components/sections/Status';
-import Contact from '@/components/sections/Contact';
+import FAQ from '@/components/sections/FAQ';
 import Footer from '@/components/sections/Footer';
 
 export default function Home() {
@@ -31,7 +31,7 @@ export default function Home() {
         <WhyNow />
         <WinWin />
         <Status />
-        <Contact />
+        <FAQ />
       </main>
       <Footer />
     </>

@@ -18,7 +18,6 @@ function FixCard({
           <Icon className="w-5 h-5 text-[#F7931A]" />
         </div>
         <p className="font-bold text-[#0B1220] mb-2">{problem}</p>
-        <p className="text-[#F7931A] font-bold mb-2">&rarr;</p>
         <p className="text-[#3C4A66]">{solution}</p>
       </div>
     </div>
@@ -45,23 +44,23 @@ export default function Fix() {
         <div className="grid sm:grid-cols-2 gap-6">
           <FixCard
             Icon={Users}
-            problem="Counterparties can’t find each other"
-            solution="A shared API any wallet can plug into. Every wallet’s users reach every other wallet’s users."
+            problem="Counterparties can't find each other"
+            solution="ColdPay provides a shared API any wallet can plug into. Every wallet's users reach every other wallet's users."
           />
           <FixCard
             Icon={Coins}
             problem="Liquidity is fragmented across silos"
-            solution="One unified order book. Concentrated depth across all integrated wallets."
+            solution="ColdPay maintains one unified order book with concentrated depth across all integrated wallets."
           />
           <FixCard
             Icon={Scale}
-            problem="Free option exploits the offerer"
-            solution="Coordinator broadcasts atomically. Both parties commit, or neither does, no exploitable window."
+            problem="The taker can exploit the 'free option'"
+            solution="ColdPay broadcasts the funding transaction atomically. Both parties commit, or neither does, no exploitable window."
           />
           <FixCard
             Icon={LineChart}
             problem="Payout curves are too complex"
-            solution="We build the four standard option payouts (PUT/CALL × buy/sell). Wallets just verify and sign."
+            solution="ColdPay builds the four standard option payouts (PUT/CALL × buy/sell). Wallets just verify and sign."
           />
         </div>
       </div>

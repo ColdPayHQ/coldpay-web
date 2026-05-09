@@ -1,5 +1,32 @@
 import { ArrowLeftRight, ArrowDown, ArrowUp } from 'lucide-react';
 
+function WalletBox({ label }: { label: string }) {
+  return (
+    <div className="border border-[#2A3554] rounded-md px-6 py-5 text-center min-w-[130px] bg-[#1A2540]">
+      <p className="text-xs uppercase tracking-widest text-[#6B7894] mb-1">Wallet</p>
+      <p className="font-semibold text-[#E8ECF5]">{label}</p>
+    </div>
+  );
+}
+
+function CoordinatorBox() {
+  return (
+    <div className="border-2 border-[#F7931A] rounded-md px-8 py-5 text-center bg-[#1A2540]">
+      <p className="text-xs uppercase tracking-widest text-[#F7931A] mb-1">ColdPay</p>
+      <p className="font-bold text-[#E8ECF5] text-lg">Coordinator</p>
+    </div>
+  );
+}
+
+function BottomBox({ title, sub }: { title: string; sub: string }) {
+  return (
+    <div className="flex-1 border border-[#2A3554] rounded-md px-4 py-4 text-center bg-[#1A2540]">
+      <p className="font-semibold text-[#E8ECF5] text-sm mb-1">{title}</p>
+      <p className="text-xs text-[#6B7894]">{sub}</p>
+    </div>
+  );
+}
+
 export default function Coordinator() {
   return (
     <section id="how" className="bg-[#0B1220] py-24">
@@ -20,62 +47,70 @@ export default function Coordinator() {
           Sits between the parties. Handles the protocol machinery. Never touches the keys.
         </p>
 
-        {/* Architecture diagram */}
-        <div className="flex flex-col items-center gap-0">
-          {/* Top row: Maker, Coordinator, Taker */}
-          <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-0 w-full">
-            {/* Maker wallet */}
-            <div className="border border-[#2A3554] rounded-md px-6 py-4 text-center min-w-[140px] bg-[#1A2540]">
-              <p className="text-xs uppercase tracking-widest text-[#6B7894] mb-1">Wallet</p>
-              <p className="font-semibold text-[#E8ECF5]">Maker</p>
-            </div>
+        {/* ── DESKTOP diagram ───────────────────────────────────────────── */}
+        {/*
+          Layout: [Maker + →] [center column] [← + Taker]
+          items-start ensures Maker/Taker tops align with the Coordinator top.
+          Maker/Taker use items-center internally so the → icon centers on the box.
+          The center column stacks Coordinator → arrows → bottom boxes in one
+          flex-col, so ArrowDown sits exactly over Bitcoin and ArrowUp over Oracle.
+        */}
+        <div className="hidden md:flex items-start justify-center">
 
-            {/* Arrow left-right (desktop) / down (mobile) */}
-            <div className="md:mx-4 flex items-center text-[#F7931A]">
-              <span className="md:hidden"><ArrowDown className="w-5 h-5" /></span>
-              <span className="hidden md:inline"><ArrowLeftRight className="w-5 h-5" /></span>
-            </div>
-
-            {/* Coordinator */}
-            <div className="border-2 border-[#F7931A] rounded-md px-8 py-5 text-center min-w-[180px] bg-[#1A2540]">
-              <p className="text-xs uppercase tracking-widest text-[#F7931A] mb-1">ColdPay</p>
-              <p className="font-bold text-[#E8ECF5] text-lg">Coordinator</p>
-            </div>
-
-            {/* Arrow left-right (desktop) / down (mobile) */}
-            <div className="md:mx-4 flex items-center text-[#F7931A]">
-              <span className="md:hidden"><ArrowDown className="w-5 h-5" /></span>
-              <span className="hidden md:inline"><ArrowLeftRight className="w-5 h-5" /></span>
-            </div>
-
-            {/* Taker wallet */}
-            <div className="border border-[#2A3554] rounded-md px-6 py-4 text-center min-w-[140px] bg-[#1A2540]">
-              <p className="text-xs uppercase tracking-widest text-[#6B7894] mb-1">Wallet</p>
-              <p className="font-semibold text-[#E8ECF5]">Taker</p>
-            </div>
+          {/* Left: Maker + horizontal arrow */}
+          <div className="flex items-center gap-3">
+            <WalletBox label="Maker" />
+            <ArrowLeftRight className="w-5 h-5 text-[#F7931A] flex-shrink-0" />
           </div>
 
-          {/* Down arrow from coordinator */}
-          <div className="flex justify-center my-3 text-[#F7931A]">
-            <ArrowDown className="w-5 h-5" />
-          </div>
+          {/* Center column */}
+          <div className="flex flex-col">
+            <CoordinatorBox />
 
-          {/* Bottom row: Bitcoin + Oracle */}
-          <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8">
-            <div className="border border-[#2A3554] rounded-md px-6 py-4 text-center min-w-[160px] bg-[#1A2540]">
-              <p className="font-semibold text-[#E8ECF5] mb-1">Bitcoin network</p>
-              <p className="text-xs text-[#6B7894]">Funding &amp; settlement</p>
-            </div>
-
-            <div className="border border-[#2A3554] rounded-md px-6 py-4 text-center min-w-[160px] bg-[#1A2540] relative">
-              <p className="font-semibold text-[#E8ECF5] mb-1">Oracle</p>
-              <p className="text-xs text-[#6B7894]">Attests to outcome at expiry</p>
-              {/* Up arrow from Oracle to coordinator */}
-              <div className="absolute -top-8 left-1/2 -translate-x-1/2 text-[#F7931A]">
-                <ArrowUp className="w-5 h-5" />
+            {/* Vertical arrows — flex-1 children mirror the bottom boxes below */}
+            <div className="flex gap-4">
+              <div className="flex-1 flex justify-center py-3">
+                <ArrowDown className="w-5 h-5 text-[#F7931A]" />
+              </div>
+              <div className="flex-1 flex justify-center py-3">
+                <ArrowUp className="w-5 h-5 text-[#F7931A]" />
               </div>
             </div>
+
+            {/* Bottom boxes — flex-1 keeps widths equal and arrows above aligned */}
+            <div className="flex gap-4">
+              <BottomBox title="Bitcoin network" sub="Funding &amp; settlement" />
+              <BottomBox title="Oracle" sub="Attests to outcome at expiry" />
+            </div>
           </div>
+
+          {/* Right: horizontal arrow + Taker */}
+          <div className="flex items-center gap-3">
+            <ArrowLeftRight className="w-5 h-5 text-[#F7931A] flex-shrink-0" />
+            <WalletBox label="Taker" />
+          </div>
+
+        </div>
+
+        {/* ── MOBILE diagram ────────────────────────────────────────────── */}
+        <div className="md:hidden flex flex-col items-center gap-0">
+          <WalletBox label="Maker" />
+          <div className="py-2 text-[#F7931A]"><ArrowDown className="w-5 h-5" /></div>
+          <CoordinatorBox />
+          <div className="flex w-full max-w-xs gap-4">
+            <div className="flex-1 flex justify-center py-2">
+              <ArrowDown className="w-5 h-5 text-[#F7931A]" />
+            </div>
+            <div className="flex-1 flex justify-center py-2">
+              <ArrowUp className="w-5 h-5 text-[#F7931A]" />
+            </div>
+          </div>
+          <div className="flex w-full max-w-xs gap-4">
+            <BottomBox title="Bitcoin network" sub="Funding &amp; settlement" />
+            <BottomBox title="Oracle" sub="Attests to outcome at expiry" />
+          </div>
+          <div className="py-2 text-[#F7931A]"><ArrowDown className="w-5 h-5" /></div>
+          <WalletBox label="Taker" />
         </div>
 
         <p className="text-center italic text-[#F7931A] mt-12 text-sm">

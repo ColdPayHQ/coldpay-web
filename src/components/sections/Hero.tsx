@@ -12,7 +12,7 @@ export default function Hero() {
       <div className="relative max-w-[1200px] mx-auto px-6 pt-24 pb-20 w-full">
         {/* Eyebrow */}
         <p className="text-xs uppercase tracking-[0.2em] font-semibold text-[#F7931A] mb-6">
-          BTC Prague 2026 · Now in Beta
+          Power your Bitcoin wallet with DLCs
         </p>
 
         {/* Headline block with left orange bar */}
@@ -29,28 +29,28 @@ export default function Hero() {
               Self-custodial Bitcoin options, in your wallet.
             </h1>
             <p className="text-lg text-[#B7C0D4] leading-relaxed max-w-2xl mb-10">
-              ColdPay is a DLC coordinator API that lets any Bitcoin wallet offer a liquid market
-              for PUT and CALL options, without taking custody of user funds.
+              ColdPay is an API service that lets any Bitcoin wallet offer a liquid market for PUT
+              and CALL options, without taking custody of user funds.
             </p>
             <div className="flex flex-wrap gap-4">
               <a
-                href="#contact"
+                href="#how"
                 className="bg-[#F7931A] text-[#0B1220] font-semibold px-6 py-3 rounded-md hover:bg-[#e8841a] transition-colors"
               >
-                Talk to us
+                How it works
               </a>
               <a
-                href="#how"
+                href="#integrate"
                 className="border border-[#2A3554] text-[#E8ECF5] font-semibold px-6 py-3 rounded-md hover:border-[#F7931A] transition-colors"
               >
-                How it works
+                Integrate
               </a>
             </div>
           </div>
         </div>
 
         <p className="mt-10 text-sm italic text-[#F7931A]">
-          Looking for wallet partners. Let’s talk in Prague.
+          Looking for wallet partners. Let&apos;s talk in BTC Prague 2026.
         </p>
       </div>
     </section>
