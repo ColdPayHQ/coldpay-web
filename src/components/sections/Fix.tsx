@@ -1,4 +1,4 @@
-import { Users, Coins, Scale, LineChart } from 'lucide-react';
+import { Users, Coins, Scale, LineChart, Frown, Smile } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 
 function FixCard({
@@ -17,11 +17,13 @@ function FixCard({
         <div className="w-10 h-10 rounded-full bg-[#F7931A]/10 flex items-center justify-center mb-5">
           <Icon className="w-5 h-5 text-[#F7931A]" />
         </div>
-        <p className="font-bold text-[#0B1220] mb-2">
-          <span className="text-gray-300 mr-1">😢</span>{problem}
+        <p className="font-bold text-[#0B1220] mb-2 flex items-center gap-2">
+          <Frown className="w-5 h-5 text-gray-300 flex-shrink-0" />
+          {problem}
         </p>
-        <p className="text-[#3C4A66]">
-          <span className="mr-1">😊</span>{solution}
+        <p className="text-[#3C4A66] flex items-start gap-2">
+          <Smile className="w-5 h-5 flex-shrink-0 mt-0.5" />
+          {solution}
         </p>
       </div>
     </div>
