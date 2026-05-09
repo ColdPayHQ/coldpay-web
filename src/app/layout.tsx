@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     title: 'ColdPay: Self-custodial Bitcoin options, in your wallet.',
     description:
       'Self-custodial PUT and CALL options in Bitcoin, powered by DLCs. Plug into any wallet. No custody. No liquidations.',
-    url: 'https://coldpay.me',
+    url: 'https://www.coldpay.me',
     siteName: 'ColdPay',
     images: [
       {
