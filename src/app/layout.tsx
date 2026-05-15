@@ -6,15 +6,19 @@ export const metadata: Metadata = {
   title: 'ColdPay: Self-custodial Bitcoin options, in your wallet.',
   description:
     'Self-custodial PUT & CALL Bitcoin options, powered by DLCs. Plug into any wallet. No custody. No liquidations.',
+  icons: {
+    icon: '/og-image.png',
+    apple: '/og-image.png',
+  },
   openGraph: {
     title: 'ColdPay: Self-custodial Bitcoin options, in your wallet.',
     description:
-      'Self-custodial PUT and CALL options in Bitcoin, powered by DLCs. Plug into any wallet. No custody. No liquidations.',
-    url: 'https://www.coldpay.me',
+      'Self-custodial PUT & CALL Bitcoin options, powered by DLCs. Plug into any wallet. No custody. No liquidations.',
+    url: 'https://coldpay.me',
     siteName: 'ColdPay',
     images: [
       {
-        url: '/public/og-image.png',
+        url: '/og-image.png',
         width: 1200,
         height: 630,
         alt: 'ColdPay',
@@ -27,7 +31,7 @@ export const metadata: Metadata = {
     title: 'ColdPay: Self-custodial Bitcoin options, in your wallet.',
     description:
       'Self-custodial PUT & CALL Bitcoin options, powered by DLCs. Plug into any wallet. No custody. No liquidations.',
-    images: ['/public/og-image.png'],
+    images: ['/og-image.png'],
   },
 };
 
