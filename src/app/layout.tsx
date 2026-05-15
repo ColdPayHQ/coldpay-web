@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   description:
     'Self-custodial PUT & CALL Bitcoin options, powered by DLCs. Plug into any wallet. No custody. No liquidations.',
   icons: {
-    icon: '/src/app/favicon.png',
-    apple: '/src/app/favicon.png',
+    icon: '/favicon.png',
+    apple: '/favicon.png',
   },
   openGraph: {
     title: 'ColdPay: Self-custodial Bitcoin options, in your wallet.',
