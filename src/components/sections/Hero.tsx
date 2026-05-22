@@ -30,7 +30,7 @@ export default function Hero() {
             </h1>
             <p className="text-lg text-[#B7C0D4] leading-relaxed max-w-2xl mb-10">
               ColdPay is an API service that lets any Bitcoin wallet offer a liquid market for PUT
-              and CALL options, without taking custody of user funds.
+              and CALL options, respecting privacy and without taking custody of user funds.
             </p>
             <div className="flex flex-wrap gap-4">
               <a
