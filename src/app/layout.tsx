@@ -1,19 +1,20 @@
 import type { Metadata } from 'next';
 import './globals.css';
 
+const description =
+  'ColdPay is an API service that lets any Bitcoin wallet offer a liquid market for PUT and CALL options, respecting privacy and without taking custody of user funds.';
+
 export const metadata: Metadata = {
   metadataBase: new URL('https://coldpay.me'),
   title: 'ColdPay: Self-custodial Bitcoin options, in your wallet.',
-  description:
-    'Self-custodial PUT & CALL Bitcoin options, powered by DLCs. Plug into any wallet. No custody. No liquidations.',
+  description,
   icons: {
     icon: '/og-image.png',
     apple: '/og-image.png',
   },
   openGraph: {
     title: 'ColdPay: Self-custodial Bitcoin options, in your wallet.',
-    description:
-      'Self-custodial PUT & CALL Bitcoin options, powered by DLCs. Plug into any wallet. No custody. No liquidations.',
+    description,
     url: 'https://coldpay.me',
     siteName: 'ColdPay',
     images: [
@@ -29,8 +30,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'ColdPay: Self-custodial Bitcoin options, in your wallet.',
-    description:
-      'Self-custodial PUT & CALL Bitcoin options, powered by DLCs. Plug into any wallet. No custody. No liquidations.',
+    description,
     images: ['/og-image.png'],
   },
 };
