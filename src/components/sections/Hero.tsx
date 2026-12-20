@@ -50,7 +50,7 @@ export default function Hero() {
         </div>
 
         <p className="mt-10 text-sm italic text-[#F7931A]">
-          Looking for wallet partners. Feel free to contact us!
+          Looking for wallet partners. Feel free to <a href="https://x.com/raul_6102" className="underline underline-offset-2">contact us</a>!
         </p>
       </div>
     </section>
