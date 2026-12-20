@@ -50,7 +50,7 @@ export default function Hero() {
         </div>
 
         <p className="mt-10 text-sm italic text-[#F7931A]">
-          Looking for wallet partners. Let&apos;s talk in BTC Prague 2026.
+          Looking for wallet partners. Feel free to contact us!
         </p>
       </div>
     </section>
